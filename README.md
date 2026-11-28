@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I am Srinivas<br>👀 I’m interested in Software Development.<br>🌱 I’m currently learning building web applications.<br>💞️ I’m looking to collaborate on Web Development Projects.<br>📫 How to reach me :My Email:srinivasks898@gmail.com<br>😄 Pronouns: he/him<br>⚡ Fun fact: I am a tech explorer.
+👋 Hi, I am Srinivas<br>👀 I’m interested in Software Development.<br>🌱 I’m currently learning building web applications.<br>💞️ I’m looking to collaborate on Web Development Projects.<br>📫 How to reach srinivasks898@gmail.com<br>😄 Pronouns: he/him<br>⚡ Fun fact: I am a tech explorer.
 
 
 ## 🌐 Socials:
